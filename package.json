@@ -132,7 +132,7 @@
     "run-sequence": "~2.2.1",
     "should": "~13.2.3",
     "supertest": "~7.3.0",
-    "@changesets/changelog-github": "^1.0.0",
+    "@changesets/changelog-github": "^2.0.0",
     "@changesets/cli": "^3.0.0",
     "markdownlint-cli": "0.50.0"
   },
